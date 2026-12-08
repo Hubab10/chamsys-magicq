@@ -1,0 +1,3 @@
+# Chamsys Magicq
+
+Windows reference.
