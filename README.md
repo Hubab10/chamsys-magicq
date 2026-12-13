@@ -123,3 +123,4 @@ Open Setup and use the fixture library update option, or download the latest lib
 ChamSys, MagicQ, and MagicDMX are trademarks of ChamSys Ltd. This page is an independent guide and is not affiliated with or endorsed by ChamSys. Feature names and menu paths follow current MagicQ releases and may change between versions.
 
 <!-- m:bfa9666cee -->
+
